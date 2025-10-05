@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>แจ้งเบาะแส / ปรึกษาเรื่องทรัพย์สินออนไลน์</title>
+  <style>
+    :root{
+      --green:#06C755;
+      --dark:#222;
+      --muted:#666;
+      --bg:#f7f7f7;
+      --card:#fff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Helvetica Neue",Arial,sans-serif;
+      background:var(--bg);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{
+      max-width:720px;
+      margin:28px auto;
+      padding:18px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      padding:22px;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:12px;
+    }
+    .logo{
+      width:56px;height:56px;
+      border-radius:10px;
+      background:linear-gradient(135deg,var(--green),#05a648);
+      display:flex;align-items:center;justify-content:center;
+      color:#fff;font-weight:700;font-size:20px;
+    }
+    h1{
+      margin:0;font-size:20px;
+    }
+    p.lead{
+      margin:14px 0 18px;
+      font-size:17px;
+      line-height:1.6;
+    }
+    ul.steps{
+      padding:0 20px;
+      margin:0 0 20px;
+      list-style:decimal;
+    }
+    ul.steps li{
+      margin:10px 0;
+      font-size:16px;
+      line-height:1.5;
+    }
+    .cta{
+      margin-top:16px;
+      text-align:center;
+    }
+    .btn{
+      display:inline-block;
+      padding:14px 28px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      color:#fff;
+      background:var(--green);
+      font-size:18px;
+      box-shadow:0 6px 12px rgba(6,199,85,0.18);
+    }
+    .note{
+      margin-top:18px;
+      font-size:13px;
+      color:var(--muted);
+    }
+    footer{
+      margin-top:18px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="logo">แจ</div>
+        <div>
+          <h1>เผยวิธีรับทรัพย์ที่เสียหายทางออนไลน์ — แจ้งและให้ความร่วมมือ</h1>
+          <div style="font-size:13px;color:var(--muted);margin-top:6px;">หากคุณตกเป็นเหยื่อหรือมีเบาะแส สามารถติดต่อเราเพื่อดำเนินการได้</div>
+        </div>
+      </header>
+
+      <p class="lead">
+        เผยวิธีรับทรัพย์ที่เสียหายทางออนไลน์<br>
+        แจ้งเบาะแสและข้อมูล<br>
+        ให้ความร่วมมือ<br>
+        เข้าสู่กระบวนการ<br>
+      </p>
+
+      <ul class="steps">
+        <li>ติดต่อปรึกษาขั้นตอนหรือส่งหลักฐานเพื่อดำเนินการได้ที่นี่</li>
+        <li>ส่งหลักฐาน (ภาพหน้าจอ / ข้อความ / รายละเอียดการโอน) เพื่อให้ทีมตรวจสอบ</li>
+        <li>ทีมงานจะแจ้งขั้นตอนถัดไปและวิธีการรักษาหลักฐาน</li>
+      </ul>
+
+      <div class="cta">
+        <a class="btn" href="https://lin.ee/3nkzanm" target="_blank" rel="noopener noreferrer">ติดต่อเจ้าหน้าที่ (LINE)</a>
+      </div>
+
+      <p class="note">
+        หมายเหตุ: กรุณาส่งข้อมูลที่เกี่ยวข้องให้ครบถ้วน ทีมงานจะติดต่อกลับโดยเร็วที่สุด บัญชีนี้ไม่ใช่หน่วยงานทางการ หากเป็นกรณีฉุกเฉินกรุณาติดต่อหน่วยงานที่เกี่ยวข้อง
+      </p>
+
+      <footer>
+        © <span id="year"></span> ทีมช่วยเหลือ - แจ้งเบาะแสการโกงออนไลน์
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
